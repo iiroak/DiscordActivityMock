@@ -1,5 +1,16 @@
 [
     {
+        "name": "Asphalt Legends",
+        "folder": "Asphalt 9 Legends",
+        "exe": "Asphalt9_Steam_x64_rtl",
+        "steamManifest": {
+            "appId": "1815780",
+            "name": "Asphalt Legends",
+            "stateFlags": "1026",
+            "installDir": "Asphalt 9 Legends"
+        }
+    },
+    {
         "name": "Arc Raiders",
         "folder": "Arc Raiders",
         "exe": "PioneerGame"
