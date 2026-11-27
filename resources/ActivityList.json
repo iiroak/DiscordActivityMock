@@ -550,5 +550,10 @@
         "name": "WORLD OF WARCRAFT: FOREVER",
         "folder": "_forever_",
         "exe": "wow"
+    },
+    {
+        "name": "ARKHERON Early Access",
+        "folder": "Arkheron",
+        "exe": "Arkheron"
     }
 ]
