@@ -555,5 +555,10 @@
         "name": "ARKHERON Early Access",
         "folder": "Arkheron",
         "exe": "Arkheron"
+    },
+    {
+        "name": "Invokers: Titan Legacy",
+        "folder": "InvokersLauncher",
+        "exe": "Invokers"
     }
 ]
