@@ -560,5 +560,10 @@
         "name": "Invokers: Titan Legacy",
         "folder": "InvokersLauncher",
         "exe": "Invokers"
+    },
+    {
+        "name": "Subnautica 2",
+        "folder": "Subnautica2",
+        "exe": "Subnautica2"
     }
 ]
