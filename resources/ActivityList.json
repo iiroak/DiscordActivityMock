@@ -565,5 +565,10 @@
         "name": "Subnautica 2",
         "folder": "Subnautica2",
         "exe": "Subnautica2"
+    },
+    {
+        "name": "Petit Planet",
+        "folder": "Win64",
+        "exe": "petitplanet"
     }
 ]
