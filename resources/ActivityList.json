@@ -570,5 +570,10 @@
         "name": "Petit Planet",
         "folder": "Win64",
         "exe": "petitplanet"
+    },
+    {
+        "name": "Marathon",
+        "folder": "Marathon",
+        "exe": "Marathon"
     }
 ]
