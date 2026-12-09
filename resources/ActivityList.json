@@ -574,6 +574,12 @@
     {
         "name": "Marathon",
         "folder": "Marathon",
-        "exe": "Marathon"
+        "exe": "Marathon",
+        "steamManifest": {
+            "appId": "3065800",
+            "name": "Marathon",
+            "stateFlags": "1026",
+            "installDir": "Marathon"
+        }
     }
 ]
