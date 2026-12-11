@@ -586,5 +586,10 @@
         "name": "EXODUS",
         "folder": "EXODUS Demo",
         "exe": "Exodus"
+    },
+    {
+        "name": "ARK: Survival Ascended",
+        "folder": "ARK Survival Ascended/ShooterGame/Binaries/Win64",
+        "exe": "ArkAscended"
     }
 ]
