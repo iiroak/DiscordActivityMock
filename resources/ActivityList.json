@@ -581,5 +581,10 @@
             "stateFlags": "1026",
             "installDir": "Marathon"
         }
+    },
+    {
+        "name": "EXODUS",
+        "folder": "EXODUS Demo",
+        "exe": "Exodus"
     }
 ]
